@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+
+videos/
+outputs/
+
+runs/
+
+*.pt
+
+.DS_Store
+
